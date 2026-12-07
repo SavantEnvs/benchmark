@@ -1,0 +1,9 @@
+project: savantenvs/benchmark
+target: reporter-fuzz
+
+cmds:
+  # libFuzzer harness: RegisterBenchmark() with fuzzed names/args/labels/counters, then
+  # RunSpecifiedBenchmarks() with a fuzzed filter into the Console/JSON/CSV reporter.
+  - cmd: /mayhem/reporter_fuzz
+    libfuzzer: true
+    timeout: 10

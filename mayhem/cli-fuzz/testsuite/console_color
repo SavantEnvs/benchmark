@@ -1,0 +1,6 @@
+--benchmark_filter=BM_pa.*/a:[14]
+--benchmark_color=true
+--benchmark_counters_tabular=true
+--benchmark_min_time=0.001s
+--benchmark_min_warmup_time=0.0001
+--v=2

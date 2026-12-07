@@ -1,0 +1,4 @@
+--benchmark_filter=BM_counters
+--benchmark_format=json
+--benchmark_min_time=3x
+--benchmark_context=a=b,c=d

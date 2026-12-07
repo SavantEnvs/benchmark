@@ -1,0 +1,13 @@
+project: savantenvs/benchmark
+target: cli-fuzz
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/cli-fuzz/testsuite
+
+cmds:
+  # The input file is split on newlines into argv for benchmark::Initialize() +
+  # RunSpecifiedBenchmarks(). One input per process: Initialize() exit()s on invalid flag values.
+  - cmd: /mayhem/cli_fuzz @@
+    afl: true
+    timeout: 10

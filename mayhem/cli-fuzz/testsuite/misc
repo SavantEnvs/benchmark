@@ -1,0 +1,5 @@
+--benchmark_perf_counters=CYCLES,INSTRUCTIONS
+--benchmark_dry_run
+--benchmark_enable_random_interleaving=true
+--benchmark_out_format=json
+--benchmark_display_aggregates_only=1

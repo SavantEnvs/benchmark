@@ -1,0 +1,2 @@
+--benchmark_list_tests=true
+--benchmark_filter=BM_plain|BM_counters/n:2

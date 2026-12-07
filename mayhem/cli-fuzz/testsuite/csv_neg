@@ -1,0 +1,5 @@
+--benchmark_filter=-BM_pair
+--benchmark_format=csv
+--benchmark_time_unit=ms
+--benchmark_repetitions=3
+--benchmark_report_aggregates_only=true
